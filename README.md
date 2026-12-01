@@ -70,3 +70,9 @@ https://docs.google.com/drawings/d/1Q5Lgtvv8ssThyosyRKgx5sTRqwH-rB0GLjLLIyc1DTU/
 I got some work done on the GameObject terrain for the ground and placed a few 3D assests like trees and flowers.
 I added some Rigidbody and Collider components for the movement and collision detection for the Player GameObject.
 I looked at the Katamari code and figured I'd save this for later and work primarily just on the terrain. 
+
+### Week 10
+https://docs.google.com/drawings/d/1Q5Lgtvv8ssThyosyRKgx5sTRqwH-rB0GLjLLIyc1DTU/edit?usp=sharing
+I worked on the terrain a little more and fixed an issue with the box collider not working with the obstacle houses.
+I worked with the rest of my table to help solve their problems with the 2D and 3D finals, like animation transition issues and improper coding. 
+I also used the rest of my time trying to find background music for the game. 
